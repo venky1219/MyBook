@@ -1,0 +1,76 @@
+<svg width="600" height="600" viewBox="0 0 600 600"
+     xmlns="http://www.w3.org/2000/svg">
+
+  <!-- COLORS -->
+  <defs>
+    <linearGradient id="leftPage" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#6EDC6E"/>
+      <stop offset="100%" stop-color="#2FBF71"/>
+    </linearGradient>
+
+    <linearGradient id="rightPage" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFC857"/>
+      <stop offset="100%" stop-color="#FF8C42"/>
+    </linearGradient>
+  </defs>
+
+  <!-- CALENDAR -->
+  <rect x="230" y="70" rx="16" ry="16" width="140" height="120"
+        fill="#FFFFFF" stroke="#0F4C5C" stroke-width="8"/>
+  <rect x="230" y="70" width="140" height="36" rx="16" ry="16"
+        fill="#00B4D8"/>
+  <circle cx="260" cy="70" r="8" fill="#0F4C5C"/>
+  <circle cx="300" cy="70" r="8" fill="#0F4C5C"/>
+  <circle cx="340" cy="70" r="8" fill="#0F4C5C"/>
+
+  <!-- CHECKMARK -->
+  <path d="M270 140 L295 165 L330 120"
+        fill="none"
+        stroke="#4CAF50"
+        stroke-width="10"
+        stroke-linecap="round"
+        stroke-linejoin="round"/>
+
+  <!-- BOOK BASE -->
+  <path d="M140 220
+           Q300 170 460 220
+           V360
+           Q300 330 140 360 Z"
+        fill="#FFFFFF"
+        stroke="#0F4C5C"
+        stroke-width="10"/>
+
+  <!-- LEFT PAGE -->
+  <path d="M140 220
+           Q220 210 300 240
+           V360
+           Q220 330 140 360 Z"
+        fill="url(#leftPage)"/>
+
+  <!-- RIGHT PAGE -->
+  <path d="M460 220
+           Q380 210 300 240
+           V360
+           Q380 330 460 360 Z"
+        fill="url(#rightPage)"/>
+
+  <!-- FACE -->
+  <circle cx="275" cy="285" r="6" fill="#0F4C5C"/>
+  <circle cx="325" cy="285" r="6" fill="#0F4C5C"/>
+  <path d="M275 310 Q300 330 325 310"
+        fill="none"
+        stroke="#0F4C5C"
+        stroke-width="5"
+        stroke-linecap="round"/>
+
+  <!-- TEXT -->
+  <text x="300" y="450"
+        font-family="Poppins, Arial, sans-serif"
+        font-size="72"
+        font-weight="700"
+        text-anchor="middle">
+    <tspan fill="#00B4D8">my</tspan>
+    <tspan fill="#FF8C42">Book</tspan>
+  </text>
+
+</svg>

@@ -1,0 +1,14 @@
+{
+  "name": "mybook-fullstack",
+  "version": "1.0.0",
+  "description": "Full-stack application runner",
+  "private": true,
+  "scripts": {
+    "fullstack": "concurrently \"npm run dev --prefix backend\" \"npm run dev --prefix frontend\"",
+    "backend": "npm run dev --prefix backend",
+    "frontend": "npm run dev --prefix frontend"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.0"
+  }
+}
